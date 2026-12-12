@@ -5,7 +5,6 @@ import { FaSquareFacebook } from "react-icons/fa6";
 import { FaInstagram } from "react-icons/fa";
 import { FaLinkedin } from "react-icons/fa";
 import { FaGithub } from "react-icons/fa";
-import { AiFillTikTok } from "react-icons/ai";
 import { useTranslations } from "next-intl";
 
 const Footer = () => {
@@ -57,12 +56,6 @@ const Footer = () => {
             </a>
             <a target="_blank" href="https://github.com/pandreasantacruz">
               <FaGithub />
-            </a>
-            <a
-              target="_blank"
-              href="https://www.tiktok.com/@paulaandreasantacruz"
-            >
-              <AiFillTikTok />
             </a>
           </div>
         </div>

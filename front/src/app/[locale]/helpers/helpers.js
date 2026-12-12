@@ -32,7 +32,7 @@ export const imgTech = [
     label: "Next.js",
   },
   {
-    src: "https://res.cloudinary.com/dpo25wgdo/image/upload/v1749064739/nextjs_mbdp56.png",
+    src: "https://res.cloudinary.com/dpo25wgdo/image/upload/v1749064758/git_enuu9h.png",
     label: "Git",
   },
   {

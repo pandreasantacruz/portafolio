@@ -18,7 +18,7 @@ const CarouselSST = () => {
 
   const prevSlide = () => {
     setCurrentIndex((prevIndex) =>
-      prevIndex === 0 ? images.length - 1 : prevIndex - 1
+      prevIndex === 0 ? images.length - 1 : prevIndex - 1,
     );
   };
 
@@ -63,31 +63,36 @@ const CarouselSST = () => {
       </div>
 
       {/* Texto */}
-      <div className="flex font-sans flex-col justify-center w-full max-w-md px-4 space-y-4 md:px-0">
-        <p className="text-lg font-medium text-justify break-words font-sans">
+      <div className="flex flex-col justify-center w-full max-w-md px-4 space-y-4 font-sans md:px-0">
+        <p className="font-sans text-lg font-medium text-justify break-words">
           {t("SSTH1")}
         </p>
         <p className="text-lg font-medium text-justify break-words font-bebas">
           {tP("Pr")}
         </p>
-        <p className="text-lg text-justify break-word font-sans">
+        <p className="font-sans text-lg text-justify break-word">
           {t("SSTH2")}
         </p>
-        {/* <div className="flex flex-row gap-4">
-          <a target="_blank" href="https://pf-extreme-gym.vercel.app/">
-            <button className="px-4 py-2 bg-[#B3C3F3]  rounded-lg hover:bg-[#EF3C62]">
-              Demo
-            </button>
-          </a>
-          <a
-            target="_blank"
-            href="https://github.com/ExtremeGym25/PF-Extreme-Gym"
-          >
-            <button className="px-4 py-2 bg-[#B3C3F3]  rounded-lg hover:bg-[#EF3C62]">
-              {tP("Gh")}
-            </button>
-          </a>
-        </div> */}
+        {
+          <div className="flex flex-row gap-4">
+            <a
+              target="_blank"
+              href="https://player.cloudinary.com/embed/?cloud_name=dpo25wgdo&public_id=Nuevo_proyecto_clinica_fxljud"
+            >
+              <button className="px-4 py-2 bg-[#B3C3F3]  rounded-lg hover:bg-[#EF3C62]">
+                Video Demo
+              </button>
+            </a>
+            <a
+              target="_blank"
+              href="https://github.com/Sebaswolf31/sst-project"
+            >
+              <button className="px-4 py-2 bg-[#B3C3F3]  rounded-lg hover:bg-[#EF3C62]">
+                {tP("Gh")}
+              </button>
+            </a>
+          </div>
+        }
       </div>
     </div>
   );
