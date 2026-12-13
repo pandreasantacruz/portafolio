@@ -48,6 +48,9 @@
     "SSTH1": "MVP developed for Procimple (Colombia). A web application that allows companies to register, assign employees, and create dynamic, customizable inspections. Each company can manage its own inspections and execute them with performance metrics to verify compliance with Occupational Health and Safety (OHS) standards.",
     "SSTH2": "Built the entire user interface using React, Next.js, and Tailwind CSS, delivering dynamic, responsive, and reusable components. Designed interactive flows for creating companies, employees, and customizable inspections. Implemented user-specific views for better role-based experience. Ensured accessibility and a smooth UX across mobile and desktop devices. Integrated frontend with backend endpoints to manage users, inspections, and compliance metrics."
   },
+  "Portafolio": {
+    "Port1": " These artistic exercises show how I explore visual storytelling through hand embroidery, painting on fabric and paper, and photography. Working on denim, canvas, paper and small hoops, I experiment with color, line, texture and scale, from miniature florals to painted garments. My photographs, taken with a professional camera, capture places in southern Colombia with attention to light, color and composition."
+  },
   "Contact": {
     "C": "CONTACT ME",
     "CN": "Full Name",
