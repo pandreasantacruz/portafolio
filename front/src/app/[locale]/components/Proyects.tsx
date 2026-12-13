@@ -5,6 +5,7 @@ import Ecommerce from "./Proyectos/Ecommerce";
 import Appointments from "./Proyectos/Appointments";
 import SstProyect from "./Proyectos/SstProyect";
 import { motion } from "framer-motion";
+import Portafolio from "./Proyectos/Portafolio";
 
 const Proyects = () => {
   const t = useTranslations("Proyects");
@@ -28,6 +29,7 @@ const Proyects = () => {
           <Xtremegym></Xtremegym>
           <Ecommerce></Ecommerce>
           <Appointments></Appointments>
+          <Portafolio></Portafolio>
         </div>
       </motion.div>
     </div>

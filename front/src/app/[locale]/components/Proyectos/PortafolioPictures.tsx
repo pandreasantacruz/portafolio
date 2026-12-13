@@ -70,24 +70,24 @@ const CarouselPortafolio = () => {
         <p className="text-lg font-medium text-justify break-words font-bebas">
           {tP("Pr")}
         </p>
-        <p className="text-lg text-justify break-words">{t("Appo2")}</p>
+        <p className="text-lg text-justify break-words">{t("Port1")}</p>
         <div className="flex flex-row gap-4">
           <a
             target="_blank"
             href="https://res.cloudinary.com/dpo25wgdo/video/upload/v1749159568/Nuevo_proyecto_clinica_fxljud.mp4"
           >
             <button className="px-4 py-2 bg-[#B3C3F3]  rounded-lg hover:bg-[#EF3C62]">
-              Video Demo
+              View Art Portfolio
             </button>
           </a>
-          <a
+          {/*<a
             target="_blank"
             href="https://github.com/pandreasantacruz/ProyectoClinica"
           >
             <button className="px-4 py-2 bg-[#B3C3F3]  rounded-lg hover:bg-[#EF3C62]">
               {tP("Gh")}
             </button>
-          </a>
+          </a>*/}
         </div>
       </div>
     </div>

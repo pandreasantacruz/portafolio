@@ -5,7 +5,7 @@ const Portafolio = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   // Datos del modal (puedes parametrizar o traer de props)
-  const title = "PORTAFOLIO";
+  const title = "EMBROIDERY, PAINTING AND PHOTOGRAPHY";
   const content = <CarouselPortafolio />;
 
   return (
@@ -14,15 +14,18 @@ const Portafolio = () => {
         className="flex flex-col items-center justify-center w-full max-w-sm p-4 mx-auto transition-transform duration-300 border rounded-lg shadow cursor-pointer border-redP hover:scale-110"
         onClick={() => setIsOpen(true)}
       >
-        <h3 className="pb-2 font-sans font-bold text-center">PORTAFOLIO</h3>
+        <h3 className="pb-2 font-sans font-bold text-center">
+          VISUAL EXPLORATIONS
+        </h3>
         <div className="flex items-center w-full h-40">
           <img
-            src="https://res.cloudinary.com/dpo25wgdo/image/upload/v1749147997/Appoint1_zrbfuj.png"
-            alt="imagenXtremeGym"
+            src="VISUAL EXPLORATIONS: EMBROIDERY, PAINTING AND PHOTOGRAPHY
+"
+            alt="imagenPortafolio"
             className="object-cover w-full h-full pb-2 rounded"
           />
         </div>
-        <p className="font-bebas">Full Stack Developer</p>
+        <p className="font-bebas">Artist and Photographer</p>
       </div>
 
       {isOpen && (
