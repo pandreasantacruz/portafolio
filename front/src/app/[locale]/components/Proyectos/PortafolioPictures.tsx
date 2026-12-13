@@ -74,7 +74,7 @@ const CarouselPortafolio = () => {
         <div className="flex flex-row gap-4">
           <a
             target="_blank"
-            href="https://res.cloudinary.com/dpo25wgdo/video/upload/v1749159568/Nuevo_proyecto_clinica_fxljud.mp4"
+            href="https://canva.link/andrea-santacruz-portafolio"
           >
             <button className="px-4 py-2 bg-[#B3C3F3]  rounded-lg hover:bg-[#EF3C62]">
               View Art Portfolio
