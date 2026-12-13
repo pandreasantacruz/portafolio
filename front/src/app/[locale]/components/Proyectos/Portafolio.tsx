@@ -19,8 +19,7 @@ const Portafolio = () => {
         </h3>
         <div className="flex items-center w-full h-40">
           <img
-            src="VISUAL EXPLORATIONS: EMBROIDERY, PAINTING AND PHOTOGRAPHY
-"
+            src="https://res.cloudinary.com/dpo25wgdo/image/upload/v1797128783/Copia_de_Andrea_Santacruz_NYU_aphdey.png"
             alt="imagenPortafolio"
             className="object-cover w-full h-full pb-2 rounded"
           />
