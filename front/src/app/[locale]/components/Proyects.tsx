@@ -6,6 +6,7 @@ import Appointments from "./Proyectos/Appointments";
 import SstProyect from "./Proyectos/SstProyect";
 import { motion } from "framer-motion";
 import Portafolio from "./Proyectos/Portafolio";
+import Landing from "./Proyectos/Landing";
 
 const Proyects = () => {
   const t = useTranslations("Proyects");
@@ -25,6 +26,7 @@ const Proyects = () => {
           {t("Pp1")}
         </p>
         <div className="flex flex-wrap justify-center gap-4 py-4">
+          <Landing></Landing>
           <SstProyect></SstProyect>
           <Xtremegym></Xtremegym>
           <Ecommerce></Ecommerce>

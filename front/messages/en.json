@@ -52,6 +52,16 @@
     "Port1": " These artistic exercises show how I explore visual storytelling through hand embroidery, painting on fabric and paper, and photography. Working on denim, canvas, paper and small hoops, I experiment with color, line, texture and scale, from miniature florals to painted garments. My photographs, taken with a professional camera, capture places in southern Colombia with attention to light, color and composition.",
     "Port2": "I developed compositions for hand-embroidered and painted pieces, experimenting with color, line, texture and scale on denim, canvas, paper and small hoops. I created works ranging from miniature florals to painted garments, and photographed places in southern Colombia with a focus on light, color and composition. I also curated and organized these works into a visual portfolio."
   },
+  "Landing": {
+    "Landing1": "I design and develop landing pages for Google marketing campaigns, mainly for repair companies, as well as complete websites for clients. I work with WordPress, Shopify and GoHighLevel, integrating custom HTML, CSS and JavaScript. I also built end-to-end automation workflows in GoHighLevel to streamline lead capture.",
+    "Landing2": "Led the complete visual design of each page, from layout and structure to image selection and composition. Created attractive, cohesive designs with a clear visual hierarchy, adapting them to every screen size, including desktop, tablet and mobile. Configured lead capture forms and automated follow-up workflows.",
+    "Ex1": "Console Repair",
+    "Ex2": "Custom PC",
+    "Ex3": "Tire Service",
+    "Ex4": "Truck & Trailer Website",
+    "Ex5": "Electronics Repair Website",
+    "Ex6": "BuyBack"
+  },
   "Contact": {
     "C": "CONTACT ME",
     "CN": "Full Name",
