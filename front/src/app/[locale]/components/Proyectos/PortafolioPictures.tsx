@@ -70,7 +70,7 @@ const CarouselPortafolio = () => {
         <p className="text-lg font-medium text-justify break-words font-bebas">
           {tP("Pr")}
         </p>
-        <p className="text-lg text-justify break-words">{t("Port1")}</p>
+        <p className="text-lg text-justify break-words">{t("Port2")}</p>
         <div className="flex flex-row gap-4">
           <a
             target="_blank"
