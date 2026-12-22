@@ -63,7 +63,7 @@
     "Ex6": "BuyBack"
   },
   "WebApp": {
-    "Web1": " Una plataforma web que ofrece a los clientes cotizaciones al instante y permite a cada negocio personalizar sus servicios, dispositivos y precios. Cada negocio tiene su propio widget. Incluye un panel de administración para cada negocio y un administrador global para gestionar la plataformaLos paneles de cada negocio y del superadministrador muestran estadísticas y el origen de cada cotización, como una campaña específica de Google Ads o el widget directamente. Actualmente está activa y en uso. ",
+    "Web1": " Una plataforma web que ofrece a los clientes cotizaciones al instante y permite a cada negocio personalizar sus servicios, dispositivos y precios. Cada negocio tiene su propio widget. Incluye un panel de administración para cada negocio y un administrador global para gestionar la plataforma. Los paneles de cada negocio y del superadministrador muestran estadísticas y el origen de cada cotización, como una campaña específica de Google Ads o el widget directamente. Actualmente está activa y en uso. ",
     "Web2": "Diseñé el funcionamiento completo de la plataforma, incluyendo la lógica del back-end, la estructura de la base de datos, el flujo de datos y los roles de administración. Diseñé el front-end, definiendo la experiencia de usuario, la distribución, los colores y el estilo visual, y construí la aplicación en Zite, que proporciona la infraestructura del back-end. Diseñé los paneles de estadísticas y el seguimiento del origen de las cotizaciones, para que los negocios vean qué campañas de Google Ads y qué canales generan solicitudes."
   },
   "Contact": {

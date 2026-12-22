@@ -63,7 +63,7 @@
     "Ex6": "BuyBack"
   },
   "WebApp": {
-    "Web1": "A web platform that gives customers instant, real-time quotes and lets each business customize its own services, devices and prices. It includes an admin panel for each business and a global admin to manage the platform, businesses can also embed the quoting tool on their own websites through a widget Business and super admin dashboards display statistics and show where each quote came from, such as a specific Google Ads campaign or the widget directly. Is currently live and in use. ",
+    "Web1": "A web platform that gives customers instant, real-time quotes and lets each business customize its own services, devices and prices. It includes an admin panel for each business and a global admin to manage the platform, businesses can also embed the quoting tool on their own websites through a widget. Business and super admin dashboards display statistics and show where each quote came from, such as a specific Google Ads campaign or the widget directly. Is currently live and in use. ",
     "Web2": " Designed how the platform works end to end, including back-end logic, database structure, data flow and admin roles. Designed analytics dashboards and quote source tracking to help businesses see which Google Ads campaigns and channels generate quotes. Designed the front end, defining user experience, layout, colors and visual style, and built the application on Zite, which provides the back-end infrastructure."
   },
   "Contact": {
